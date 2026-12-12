@@ -1,0 +1,11 @@
+{
+  "name": "ChambaYa OS 30",
+  "short_name": "ChambaYa",
+  "description": "Marketplace local de servicios y herramientas IA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08131f",
+  "theme_color": "#08131f",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
